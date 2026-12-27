@@ -2,7 +2,7 @@ window.STANDALONE_CONFIG = {
   "studioToken": "letter-test",
   "giftId": "letter-test",
   "recipientName": "Lisaque",
-  "to": "Lisaque",
+  "to": "27/12/26",
   "title": "Feliz Cumpleaños Amor.",
   "date": "27 de diciembre 2026",
   "letterTo": "para alishamara",
