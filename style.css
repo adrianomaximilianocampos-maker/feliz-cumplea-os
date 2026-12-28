@@ -1786,3 +1786,12 @@ body::before {
   animation: gateShake 0.4s ease-in-out !important;
 }
 
+/* Ocultar botón y modal/visor de memoria secreta + fotos Polaroid */
+[id*="secret"],
+[class*="secret-memory"],
+[class*="memory-button"],
+[class*="polaroid"],
+.photo-memory,
+.secret-modal {
+  display: none !important;
+}
