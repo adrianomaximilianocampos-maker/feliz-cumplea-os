@@ -188,49 +188,43 @@ window.Particles = (function () {
       const s = this.size;
       const v = this.petalVariant;
 
-      if (this.config.type === 'petal') {
-        // Asymmetric organic petal using variant offsets
-        targetCtx.beginPath();
-        targetCtx.moveTo(0, 0);
-        targetCtx.bezierCurveTo(
-          s * v[0], s * v[1],
-          s * v[2], s * v[3],
-          s * v[4], s * v[5]
-        );
-        targetCtx.bezierCurveTo(
-          s * v[6], s * v[7],
-          s * v[8], s * v[9],
-          0, 0
-        );
-        targetCtx.fill();
+// Globo simple con cuerda, nudo, cuerpo y brillo
+    const rW = s * 0.52;
+    const rH = s * 0.65;
 
-        // Subtle inner vein highlight
-        targetCtx.globalAlpha = Math.max(0, this.opacity * 0.18);
-        targetCtx.strokeStyle = '#ffffff';
-        targetCtx.lineWidth = 0.5;
-        targetCtx.beginPath();
-        targetCtx.moveTo(0, 0);
-        targetCtx.quadraticCurveTo(s * 0.2, s * 0.5, s * v[4], s * v[5]);
-        targetCtx.stroke();
+    // Cuerda
+    targetCtx.save();
+    targetCtx.globalAlpha = Math.max(0, this.opacity * 0.55);
+    targetCtx.strokeStyle = this.color;
+    targetCtx.lineWidth = Math.max(0.8, s * 0.08);
+    targetCtx.beginPath();
+    targetCtx.moveTo(0, rH * 0.95);
+    targetCtx.quadraticCurveTo(s * 0.15, rH * 1.5, -s * 0.08, rH * 2.1);
+    targetCtx.stroke();
+    targetCtx.restore();
 
-      } else if (this.config.type === 'leaf') {
-        // Asymmetric leaf
-        targetCtx.beginPath();
-        targetCtx.moveTo(0, 0);
-        targetCtx.bezierCurveTo(s * 0.9, s * 0.1, s * 0.85, s * 0.75, 0, s);
-        targetCtx.bezierCurveTo(-s * 0.75, s * 0.8, -s * 0.7, s * 0.2, 0, 0);
-        targetCtx.fill();
+    // Nudo
+    targetCtx.beginPath();
+    targetCtx.moveTo(0, rH * 0.88);
+    targetCtx.lineTo(-s * 0.12, rH * 1.05);
+    targetCtx.lineTo(s * 0.12, rH * 1.05);
+    targetCtx.closePath();
+    targetCtx.fill();
 
-        // Midrib
-        targetCtx.globalAlpha = Math.max(0, this.opacity * 0.2);
-        targetCtx.strokeStyle = '#ffffff';
-        targetCtx.lineWidth = 0.45;
-        targetCtx.beginPath();
-        targetCtx.moveTo(0, 0);
-        targetCtx.lineTo(0, s);
-        targetCtx.stroke();
+    // Cuerpo del globo
+    targetCtx.beginPath();
+    targetCtx.ellipse(0, 0, rW, rH, 0, 0, Math.PI * 2);
+    targetCtx.fill();
 
-      } else if (this.config.type === 'star') {
+    // Brillo suave
+    targetCtx.save();
+    targetCtx.globalAlpha = Math.max(0, this.opacity * 0.35);
+    targetCtx.fillStyle = '#ffffff';
+    targetCtx.beginPath();
+    targetCtx.ellipse(-rW * 0.32, -rH * 0.28, rW * 0.18, rH * 0.32, -0.35, 0, Math.PI * 2);
+    targetCtx.fill();
+    targetCtx.restore();
+    } else if (this.config.type === 'star') {
         targetCtx.beginPath();
         targetCtx.arc(0, 0, s, 0, Math.PI * 2);
         targetCtx.fill();
