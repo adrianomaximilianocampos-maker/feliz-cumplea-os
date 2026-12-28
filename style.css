@@ -19,22 +19,22 @@
    THEME TOKENS
    ══════════════════════════════════════════════════════════════ */
 :root {
-  /* Default: blush-cream */
-  --bg: #fdf6ee;
-  --bg-card: #fef9f3;
-  --bg-card2: #fffdf8;
-  --text: #2c1b14;
+/* Sage & cream */
+  --bg: #8fa392;
+  --bg-card: #f7f1e3;
+  --bg-card2: #efe7d6;
+  --text: #2c312d;
   /* Deep espresso / darker ink */
-  --text-light: #7a5c4d;
-  --text-faint: #c4a898;
-  --accent: #d4a5a5;
-  --accent-soft: #f0d6d6;
-  --gold: #c9a96e;
-  --gold-soft: #e8d5b0;
-  --shadow: rgba(180, 120, 100, 0.10);
-  --shadow-deep: rgba(100, 60, 40, 0.14);
-  --border: rgba(212, 165, 165, 0.25);
-  --tape-color: rgba(212, 185, 165, 0.38);
+  --text-light: #4e5d52;
+  --text-faint: #849388;
+  --accent: #6f8573;
+  --accent-soft: #dce5dc;
+  --gold: #b89f6d;
+  --gold-soft: #e2d5b5;
+  --shadow: rgba(44, 62, 49, 0.14);
+  --shadow-deep: rgba(28, 42, 32, 0.22);
+  --border: rgba(111, 133, 115, 0.28);
+  --tape-color: rgba(226, 213, 181, 0.55);
 
   /* Typography */
   --font-display: 'Cormorant Garamond', serif;
@@ -1785,4 +1785,4 @@ body::before {
 .gate-shake {
   animation: gateShake 0.4s ease-in-out !important;
 }
-
+
