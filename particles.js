@@ -187,7 +187,7 @@ window.Particles = (function () {
 
       const s = this.size;
       const v = this.petalVariant;
-
+if (this.config.type !== 'star') {
 // Globo simple con cuerda, nudo, cuerpo y brillo
     const rW = s * 0.52;
     const rH = s * 0.65;
@@ -224,7 +224,7 @@ window.Particles = (function () {
     targetCtx.ellipse(-rW * 0.32, -rH * 0.28, rW * 0.18, rH * 0.32, -0.35, 0, Math.PI * 2);
     targetCtx.fill();
     targetCtx.restore();
-    } else if (this.config.type === 'star') {
+   } else {
         targetCtx.beginPath();
         targetCtx.arc(0, 0, s, 0, Math.PI * 2);
         targetCtx.fill();
