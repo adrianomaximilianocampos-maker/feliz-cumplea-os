@@ -16,13 +16,13 @@ window.STANDALONE_CONFIG = {
     {
       "type": "mp3",
       "isLibrary": true,
-      "url": "https://arcade-edition.aldoramadhan16.workers.dev/files/1773904281711-n2sulb.mp3",
-      "src": "https://arcade-edition.aldoramadhan16.workers.dev/files/1773904281711-n2sulb.mp3",
-      "name": "Sampai Jadi Debu",
-      "audioName": "Sampai Jadi Debu",
-      "coverUrl": "https://arcade-edition.aldoramadhan16.workers.dev/files/1773904328731-9htah9.jpg",
-      "title": "Sampai Jadi Debu",
-      "artist": "Banda Neira"
+      "url": "https://files.catbox.moe/0ij9lc.mp3",
+      "src": "https://files.catbox.moe/0ij9lc.mp3",
+      "name": "Fluorescent Adolescent",
+      "audioName": "Fluorescent Adolescent",
+      "coverUrl": "https://files.catbox.moe/9w3rdm.jpg",
+      "title": "Fluorescent Adolescent",
+      "artist": "Arctic Monkeys"
     }
   ],
   "theme": "dusty-rose",
