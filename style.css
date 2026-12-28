@@ -95,30 +95,30 @@
 
 /* ── Dusty Rose Theme ─────────────────────────────────────────── */
 [data-theme="dusty-rose"] {
-  --bg: #fdf0f0;
-  --bg-card: #fff5f5;
-  --bg-card2: #fffafb;
-  --text: #2b1820;
-  /* Deep blackberry / darker ink */
-  --text-light: #804051;
-  --text-faint: #c49898;
-  --accent: #c4858a;
-  --accent-soft: #f0cccd;
-  --gold: #c9a96e;
-  --gold-soft: #e8d5b0;
-  --shadow: rgba(180, 100, 110, 0.10);
-  --tape-color: rgba(212, 165, 170, 0.38);
+ --bg: #8fa392;
+  --bg-card: #f7f1e3;
+  --bg-card2: #efe7d6;
+  --text: #2c312d;
+  /* Deep espresso / darker ink */
+  --text-light: #4e5d52;
+  --text-faint: #849388;
+  --accent: #6f8573;
+  --accent-soft: #dce5dc;
+  --gold: #b89f6d;
+  --gold-soft: #e2d5b5;
+  --shadow: rgba(44, 62, 49, 0.14);
+  --shadow-deep: rgba(28, 42, 32, 0.22);
+  --border: rgba(111, 133, 115, 0.28);
+  --tape-color: rgba(226, 213, 181, 0.55);
 
-  /* Envelope Rose */
-  --env-bg: #f2e4e4;
-  --env-fold: #dbbfbf;
-  /* Darkened even more */
-  --env-fold-bottom: #c9a9a9;
-  /* Darkened even more */
-  --env-flap-open: #dfcece;
-  --env-label-bg: #fffafa;
-  --env-border: rgba(196, 133, 138, 0.3);
-  --env-shadow: rgba(180, 130, 130, 0.15);
+  /* Envelope Sage */
+  --env-bg: #e6ede5;
+  --env-fold: #dee6dd;
+  --env-fold-bottom: #f0f4ef;
+  --env-flap-open: #d8e0d7;
+  --env-label-bg: #f8faf7;
+  --env-border: rgba(122, 158, 126, 0.25);
+  --env-shadow: rgba(80, 100, 80, 0.12);
 }
 
 /* ── Midnight Theme ───────────────────────────────────────────── */
